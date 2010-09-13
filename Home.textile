@@ -1,5 +1,7 @@
 Welcome to the mroonga wiki!
 
+mroonga is a MySQL pluggable storage engine for groonga.
+
 Currently, mroonga is under development, pre-alpha release.
 
 We just started this project and mroonga has many lack of features/implements
