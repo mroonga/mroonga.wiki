@@ -4,8 +4,12 @@ Currently, mroonga is under development, pre-alpha release.
 
 We just started this project and mroonga has many lack of features/implements
 
-can only create table with INT column, drop table.
+current feature
 
-cannot insert data into table.
+- create table with INT column
 
-cannot read data from table.
+- drop table
+
+- insert data
+
+- select, table scan
