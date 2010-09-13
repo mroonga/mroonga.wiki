@@ -1,1 +1,11 @@
 Welcome to the mroonga wiki!
+
+Currently, mroonga is under development, pre-alpha release.
+
+We just started this project and mroonga has many lack of features/implements
+
+*can only create table with INT column, drop table
+
+*cannot insert data
+
+*cannot write data
