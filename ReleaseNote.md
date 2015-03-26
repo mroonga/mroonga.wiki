@@ -48,12 +48,42 @@ TODO
 アップグレード方法:
   http://mroonga.org/ja/docs/upgrade.html
 
-TODO: 今回のリリースのハイライト
-みなさんからのフィードバックをお待ちしています!
+今回のリリースのハイライトは以下です。
 
-# TODO: トピックをここに
-#
-#
+* Groonga 5.0.1に対応
+* utf8_unicode_520_ciとutf8mb4_unicode_520_ciに対応
+* [実験的] MySQL 5.7のサポートを開始
+
+## Groonga 5.0.1に対応
+
+今日リリースされたGroonga 5.0.1に対応しています。Groonga 5.0.1の変更点は
+Groongaのリリースアナウンスをご覧ください。
+
+Groonga 5.0.1リリース
+http://groonga.org/ja/blog/2015/03/29/release.html
+
+## utf8_unicode_520_ciとutf8mb4_unicode_520_ciに対応
+
+COLLATION（照合順序）にutf8_unicode_520_ciとutf8mb4_unicode_520_ciを指定できるよ
+うになりました。ただし、これらを使うためにはgroonga-normalizer-mysql(*)の
+最新バージョン（1.0.9）が必要です。
+
+(*) https://github.com/groonga/groonga-normalizer-mysql
+
+照合順序の指定方法については、以下の記事を参考にしてください。
+
+4.3.4. ノーマライザーの指定方法 — Mroonga v5.01 documentation
+http://mroonga.org/ja/docs/tutorial/storage.html#how-to-specify-the-normalizer
+
+MroongaでMySQL互換の照合順序を使うには - Qiita
+http://qiita.com/groonga/items/41d12f16b091426d2158
+
+## [実験的] MySQL 5.7の対応を開始
+
+MySQL 5.7の対応を開始しました。ただし、MySQL 5.7はまだ評価版という扱いなので、
+正式サポートではありません。興味がある方は試してもらえるとうれしいです。
+
+みなさんからのフィードバックをお待ちしています!
 
 # 変更点
 
