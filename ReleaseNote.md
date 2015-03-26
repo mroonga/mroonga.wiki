@@ -1,5 +1,5 @@
 
-# 5.01 en
+# 5.01 en for Groonta-talk
 
 ```
 Hi,
@@ -32,7 +32,7 @@ TODO
 
 ```
 
-# 5.01 ja
+# 5.01 ja for groonga-dev
 
 ```
 今日は肉の日(3/29)ですね。Mroonga 5.01をリリースしました！
