@@ -52,7 +52,11 @@ http://mroonga.org/docs/tutorial/storage.html#how-to-specify-the-normalizer
 
 ## [Experimental] Start to support MySQL 5.7
 
-TODO
+We start to support MySQL 5.7 but it is not official support because MySQL 5.7
+is development stage. It may include updated InnoDB FTS feature from MySQL 5.6.
+We are happy if you tell us the result of evaluation of Mroonga and InnoDB FTS.
+
+We welcome your feedback!
 
 ## Improvements
 ## Fixes
