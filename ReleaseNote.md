@@ -45,6 +45,10 @@ they were replacing with the default normalizer (NormalizerAuto). Since the late
 version, MySQL compatible normalizer (NormalizerMySQLUnicode520CI) is used so
 the behavior is close to MySQL.
 
+Please update Mroonga carefully if you use utf8_unicode_520_ci or utf8mb4_unicode_520_ci,
+because the behavior changes at using COLLATION by such as the database reconstruction and
+column addition.
+
 The following link will help you to specify COLLATION:
 
 4.3.4. How to specify the normalizer — Mroonga v5.01 documentation
@@ -89,8 +93,11 @@ We welcome your feedback!
 
 ## Groonga 5.0.1をサポート
 
-今日リリースされたGroonga 5.0.1をサポートしています。Groonga 5.0.1の変更点は
-Groongaのリリースアナウンスをご覧ください。
+今日リリースされたGroonga 5.0.1をサポートしています。
+
+TODO: Mroongaユーザーが更新したくなるような変更点を説明する
+
+Groonga 5.0.1の変更点はGroongaのリリースアナウンスをご覧ください。
 
 Groonga 5.0.1リリース
 http://groonga.org/ja/blog/2015/03/29/release.html
