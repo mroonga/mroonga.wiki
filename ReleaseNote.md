@@ -26,7 +26,7 @@ Topics
 ## Supported Groonga 5.0.1
 
 We support Groonga 5.0.1 that is released today. The changes of Groonga 5.0.1
-are in the release announce of Groonga.:
+are in the release announce of Groonga:
 
 Groonga 5.0.1 has been released
 http://groonga.org/ja/blog/2015/03/29/release.html
