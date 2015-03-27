@@ -109,6 +109,9 @@ utf8_unicode_520_ciとutf8mb4_unicode_520_ciは、utf8_unicode_ciとutf8mb4_unic
 バージョンからはMySQL互換のノーマライザー（NormalizerMySQLUnicode520CI）が使われ
 るようになるため、よりMySQLに近い挙動になります。
 
+今までutf8_unicode_520_ciやutf8mb4_unicode_520_ciを使っていた方は、データベースを
+作り直したタイミングで挙動が変わるので注意してアップデートしてください。
+
 照合順序の指定方法については、以下のリンク先を参考にしてください。
 
 4.3.4. ノーマライザーの指定方法 — Mroonga v5.01 documentation
