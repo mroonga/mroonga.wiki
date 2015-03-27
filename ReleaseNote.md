@@ -95,7 +95,11 @@ We welcome your feedback!
 
 今日リリースされたGroonga 5.0.1をサポートしています。
 
-TODO: Mroongaユーザーが更新したくなるような変更点を説明する
+Groonga 5.0.1では、実験的な機能としてインデックスを使った正規表現検索をサポートする
+トークナイザー（TokenRegexp(*)）が追加されたり、カラムごとにスコアをカスタマイズ
+（上限値の設定や出現頻度での重みづけ）できる機能が追加されたりしています。
+
+(*) http://groonga.org/ja/docs/reference/tokenizers.html#tokenregexp
 
 Groonga 5.0.1の変更点はGroongaのリリースアナウンスをご覧ください。
 
