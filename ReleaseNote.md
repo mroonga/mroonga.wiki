@@ -19,10 +19,38 @@ Upgrade:   http://mroonga.org/docs/upgrade.html
 
 Topics
 
-*
-*
+* Supported Groonga 5.0.1
+* Supported utf8_unicode_520_ci and utf8mb4_unicode_520_ci
+* [Experimental] Start to support MySQL 5.7
 
-#
+## Supported Groonga 5.0.1
+
+We support Groonga 5.0.1 that is released today. The changes of Groonga 5.0.1
+are in the release announce of Groonga.:
+
+Groonga 5.0.1 has been released
+http://groonga.org/ja/blog/2015/03/29/release.html
+
+## Supported utf8_unicode_520_ci and utf8mb4_unicode_520_ci
+
+You can specify utf8_unicode_520_ci or utf8mb4_unicode_520_ci to COLLATION.
+But the feature depends on groonga-normalizer-mysql(*) 1.0.9 (the latest version).
+
+(*) https://github.com/groonga/groonga-normalizer-mysql
+
+utf8_unicode_520_ci and utf8mb4_unicode_520_ci are the UCA 5.2.0 version of
+utf8_unicode_ci and utf8mb4_unicode_ci. utf8_unicode_520_ci and utf8mb4_unicode_520_ci
+are not supported in groonga-normalizer-mysql of 1.0.8 and earlier versions so
+they were replacing with the default normalizer (NormalizerAuto). Since the latest
+version, MySQL compatible normalizer (NormalizerMySQLUnicode520CI) is used so
+the behavior is close to MySQL.
+
+The following link will help you to specify COLLATION:
+
+4.3.4. How to specify the normalizer — Mroonga v5.01 documentation
+http://mroonga.org/docs/tutorial/storage.html#how-to-specify-the-normalizer
+
+## [Experimental] Start to support MySQL 5.7
 
 TODO
 
