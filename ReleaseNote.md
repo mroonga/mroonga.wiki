@@ -26,9 +26,9 @@ Topics
 ## Supported utf8_unicode_520_ci and utf8mb4_unicode_520_ci
 
 You can specify utf8_unicode_520_ci or utf8mb4_unicode_520_ci to COLLATION.
-But the feature depends on groonga-normalizer-mysql(*) 1.0.9 (the latest version).
+But the feature depends on groonga-normalizer-mysql(*1) 1.0.9 (the latest version).
 
-(*) https://github.com/groonga/groonga-normalizer-mysql
+(*1) https://github.com/groonga/groonga-normalizer-mysql
 
 utf8_unicode_520_ci and utf8mb4_unicode_520_ci are the UCA 5.2.0 version of
 utf8_unicode_ci and utf8mb4_unicode_ci. utf8_unicode_520_ci and utf8mb4_unicode_520_ci
