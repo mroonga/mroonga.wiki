@@ -87,24 +87,9 @@ We welcome your feedback!
 
 今回のリリースのハイライトは以下です。
 
-* Groonga 5.0.1をサポート
 * utf8_unicode_520_ciとutf8mb4_unicode_520_ciをサポート
+* CentOS 6/7でPercona Serverをサポート
 * [実験的] MySQL 5.7のサポートを開始
-
-## Groonga 5.0.1をサポート
-
-今日リリースされたGroonga 5.0.1をサポートしています。
-
-Groonga 5.0.1では、実験的な機能としてインデックスを使った正規表現検索をサポートする
-トークナイザー（TokenRegexp(*)）が追加されたり、Windowsでデータベースの初期サイズが
-コンパクトになったりしています。ぜひ更新してみてください。
-
-(*) http://groonga.org/ja/docs/reference/tokenizers.html#tokenregexp
-
-Groonga 5.0.1の変更点はGroongaのリリースアナウンスをご覧ください。
-
-Groonga 5.0.1リリース
-http://groonga.org/ja/blog/2015/03/29/release.html
 
 ## utf8_unicode_520_ciとutf8mb4_unicode_520_ciをサポート
 
@@ -131,6 +116,14 @@ http://mroonga.org/ja/docs/tutorial/storage.html#how-to-specify-the-normalizer
 
 MroongaでMySQL互換の照合順序を使うには - Qiita
 http://qiita.com/groonga/items/41d12f16b091426d2158
+
+## CentOS 6/7でPercona Serverをサポート
+
+MySQLと非常に高い互換性を持つMySQLの派生プロダクトであるPercona Serverをサポート
+しました。CentOSの6と7向けにパッケージを提供しています。インストール方法はドキュメ
+ント(*)をご覧ください。
+
+(*) http://mroonga.org/ja/docs/install/centos.html
 
 ## [実験的] MySQL 5.7のサポートを開始
 
