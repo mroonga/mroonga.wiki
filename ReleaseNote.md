@@ -19,17 +19,9 @@ Upgrade:   http://mroonga.org/docs/upgrade.html
 
 Topics
 
-* Supported Groonga 5.0.1
 * Supported utf8_unicode_520_ci and utf8mb4_unicode_520_ci
+* Supported Percona Server on CentOS 6/7
 * [Experimental] Start to support MySQL 5.7
-
-## Supported Groonga 5.0.1
-
-We support Groonga 5.0.1 that is released today. The changes of Groonga 5.0.1
-are in the release announce of Groonga:
-
-Groonga 5.0.1 has been released
-http://groonga.org/ja/blog/2015/03/29/release.html
 
 ## Supported utf8_unicode_520_ci and utf8mb4_unicode_520_ci
 
@@ -54,6 +46,15 @@ The following link will help you to specify COLLATION:
 4.3.4. How to specify the normalizer — Mroonga v5.01 documentation
 http://mroonga.org/docs/tutorial/storage.html#how-to-specify-the-normalizer
 
+## Supported Percona Server on CentOS 6/7
+
+We support Percona Server(*2) that is a MySQL compatible database server. We
+provide Mroonga with Percona Server packages for CentOS 6 and 7. Please see
+documentation(*3) for how to install.
+
+(*2) http://www.percona.com/software/percona-server
+(*3) http://mroonga.org/docs/install/centos.html
+
 ## [Experimental] Start to support MySQL 5.7
 
 We start to support MySQL 5.7 but it is not official support because MySQL 5.7
@@ -62,10 +63,36 @@ We are happy if you tell us the result of evaluation of Mroonga and InnoDB FTS.
 
 We welcome your feedback!
 
+# Changes
+
 ## Improvements
+
+  * [storage] Supported ``PARTITION BY RANGE``. Note that this feature is not supported on MariaDB 10.
+    This limitation is derived from MariaDB 10 architecture about removing .par file.
+  * [mysql56] Disabled in-place ``ALTER TABLE`` for ``PRIMARY KEY``. This change is derived from Groonga's limitation because Groonga doesn't support to change table key type. [Reported by Hiromitsu KATO]
+  * Dropped Visual Studio 2010 and Visual Studio 2012 support. Use Visual Studio 2013 or later to build Mroonga. [GitHub#45]
+  * [windows] Added Visual Studio 2015 build support.
+  * Supported to specify options by table comment when primary key is using hash by ``PRIMARY KEY (...) USING HASH``.
+    [GitHub#46] [Patch by Naoya Murakami]
+  * Supported index column flags by index comment. You can specify ``NONE``, ``WITH_POSITION``, ``WITH_SECTION`` and ``WITH_WEIGHT`` as index column flags. Use ``FULLTEXT INDEX (...) COMMENT 'index_flags "WITH_POSITION|WITH_SECTION"'`` for example. [GitHub#47] [Patch by Naoya Murakami]
+  * Supported to build with MySQL 5.7.
+  * [rpm][centos] Supported Percona Server 5.6.x on CentOS 6/7. [Tested on CentOS 6 by Yoshino]
+  * Supported ``utf8_unicode_520_ci`` and ``utf8mb4_unicode_520_ci``. To support these collations, Mroonga now requires `groonga-normalizer-mysql <https://github.com/groonga/groonga-normalizer-mysql>`_ 1.0.9.
+
 ## Fixes
+
+  * Changed to store score in float. This backward incompatible change is derived from the Groonga DB API change in Groonga 5.0.1. There may be a case the value of score is different.
+  * Added missing error check when failed to create multiple column index in in-place ``ALTER TABLE``.
+  * [mariadb] Fixed crash bug when ``SET`` variable is used. This bug depends on MariaDB version. (<= 5.5.41 and <= 10.0.16)
+  * [rpm][centos] Fixed release number for CentOS 7. [GitHub#44] [Reported by CharAz]
+  * [mariadb55] Fixed install failure after installing and uninstalling Mroonga.
+
 ## Thanks
 
+  * Hiromitsu KATO
+  * Naoya Murakami
+  * Yoshino
+  * CharAz
 ```
 
 # 5.01 ja for groonga-dev
@@ -140,6 +167,29 @@ MySQL 5.7のサポートを開始しました。ただし、MySQL 5.7はまだ�
   http://mroonga.org/ja/docs/news.html#release-5-01
 
 ## 改良
+
+  * [ストレージモード] PARTITION BY RANGE をサポートしました。この機能は MariaDB 10.xではサポートしていません。これはMariaDB 10.xが.parファイルを削除する仕様に由来する制限です。
+  * [mysql56] PRIMARY KEY に対してコピーせずに ALTER TABLE できなくしました。この変更はGroongaの制限によるものです。Groongaではテーブルのキーの変更をサポートしていません。 [加藤さんが報告]
+  * Visual Studio 2010 と Visual Studio 2012 のサポートをやめました。Visual Studio 2013 以降をMroongaのビルドに使ってください。 [GitHub#45]
+  * [windows] Visual Studio 2015でビルドできるようにしました。
+  * プライマリーキーに PRIMARY KEY (...) USING HASH を指定しているときに、そのテーブルのコメントにオプションを指定できるようにしました。[GitHub#46] [村上さんがパッチ提供]
+  * インデックスカラムのフラグをインデックスのコメントに指定できるようにしました。 NONE や WITH_POSITION 、 WITH_SECTION や WITH_WEIGHT がインデックスカラムのフラグとして使えます。[GitHub#47] [村上さんがパッチ提供]
+  * MySQL 5.7でビルドできるようになりました。
+  * [rpm][centos] CentOS 6とCentOS 7でPercona Server 5.6.xをサポートしました。[吉野さんがCentOS 6でテスト]
+  * utf8_unicode_520_ci と utf8mb4_unicode_520_ci をサポートしました。これらの照合順序をサポートするために、Mroongaは groonga-normalizer-mysql 1.0.9 以降を必要とするようになりました。
+
 ## 修正
+
+  * スコアを浮動小数点で保持するように変更しました。この変更は非互換な変更で、GroongaのDB APIがGroonga 5.0.1で変更されたことに伴います。スコアの値がこれまでと違ってしまうことがあるかも知れません。
+  * ALTER TABLE で複数のカラムインデックスを作成するのに失敗したときのエラーチェックがなかったので追加しました。
+  * [mariadb] SET variableしたときにクラッシュする不具合を修正しました。この不具合はMariaDBのバージョンに依存します。 (<= 5.5.41 と <= 10.0.16)
+  * [rpm][centos] CentOS 7でパッケージのリリースバージョンを修正しました。[GitHub#44] [CharAzさんが報告]
+  * [mariadb55] インストール、アンインストールしてから再度インストールしようとすると失敗するのを修正しました。
+
 ## 感謝
+
+  * 加藤さん
+  * 村上さん
+  * 吉野さん
+  * CharAzさん
 ```
