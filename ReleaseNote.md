@@ -106,7 +106,7 @@ We welcome your feedback!
   http://mroonga.org/ja/docs/news.html#release-5-01
 
 ドキュメント:
-  http://mroonga.org/ja/
+  http://mroonga.org/ja/docs/
 インストールガイド:
   http://mroonga.org/ja/docs/install.html
 アップグレード方法:
