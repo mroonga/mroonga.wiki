@@ -1,3 +1,37 @@
+# 5.01 for MySQL ML (日本MySQLユーザ会)
+
+```
+3/29にMroonga 5.01をリリースしました。
+
+  http://mroonga.org/ja/docs/news.html#release-5-01
+
+今回のリリースのハイライトは以下です。
+
+  * utf8_unicode_520_ciとutf8mb4_unicode_520_ciをサポート
+  * CentOS 6/7でPercona Serverをサポート
+  * [実験的] MySQL 5.7のサポートを開始
+
+ドキュメント:
+  http://mroonga.org/ja/docs/
+インストールガイド:
+  http://mroonga.org/ja/docs/install.html
+アップグレード方法:
+  http://mroonga.org/ja/docs/upgrade.html
+
+## Mroongaとは
+
+Mroongaは全文検索エンジンであるGroongaをベースとしたMySQLの
+ストレージエンジンで、Tritonnの後継プロダクトです。高速な全
+文検索・位置情報検索ができることが特長で、いろいろなWebサー
+ビスで使われています。
+
+Mroonga - 利用者のみなさん
+http://mroonga.org/ja/users/
+
+Mroongaは国産のストレージエンジンで、日本語もバッチリ使えま
+す。MySQLで日本語のテキストを全文検索したい場合はMroongaを
+試してみてください。
+```
 
 # 5.01 en for Groonta-talk
 
