@@ -1,5 +1,9 @@
 # 5.01 for MySQL ML (日本MySQLユーザ会)
 
+TODO:
+
+  * 次回はMroongaブログのアナウンスのURLを掲載する。
+
 ```
 3/29にMroonga 5.01をリリースしました。
 
