@@ -1,3 +1,13 @@
+# 5.02 for MySQL ML (日本MySQLユーザ会)
+
+# 5.02 for groonga-talk
+
+# 5.02 for groonga-dev
+
+* Debian 8.0,Ubutnu 15.04サポートの件を追加
+* Debian 8.0だとMariaDB 10.0.16が使えるのでちょっと古いけどMroonga使えるよということも
+* レコード数の見積もりに関してパフォーマンスが改善された旨を書く
+
 # 5.01 for MySQL ML (日本MySQLユーザ会)
 
 TODO:
