@@ -8,6 +8,71 @@
 * Debian 8.0だとMariaDB 10.0.16が使えるのでちょっと古いけどMroonga使えるよということも
 * レコード数の見積もりに関してパフォーマンスが改善された旨を書く
 
+```
+今日は肉の日(4/29)ですね。Mroonga 5.02をリリースしました！
+
+  http://mroonga.org/ja/docs/news.html#release-5-02
+
+ドキュメント:
+  http://mroonga.org/ja/docs/
+インストールガイド:
+  http://mroonga.org/ja/docs/install.html
+アップグレード方法:
+  http://mroonga.org/ja/docs/upgrade.html
+
+今回のリリースのハイライトは以下のとおりです。
+
+* Debian 8.0 (jessie)とUbuntu 15.04 (vivid vervet)のサポート
+*
+
+## Debian 8.0 (jessie)とUbuntu 15.04のサポート
+
+4/25にリリースされたばかりのDebian 8.0 (jessie)と4/23にリリースされた
+Ubuntu 15.04 (Vivid Vervet)に対応しました。
+
+インストール手順については次のURLを参照してください。
+
+Debian 8.0 (jessie)の場合
+
+  http://mroonga.org/ja/docs/install/debian.html#jessie
+
+Ubuntu 15.04 (vivid vervet)の場合
+
+  http://mroonga.org/ja/docs/install/ubuntu.html
+
+mroonga.orgで案内しているMroongaのパッケージはMySQL向けになっています
+が、Debian 8.0 (jessie)とUbutnu 15.04ではMariaDBの10.0.xがディストリ
+ビューションの公式パッケージとしてインストールできます。
+
+* Debian 8.0ではMariaDB 10.0.16をインストール可能
+* Ubuntu 15.04ではMariaDB 10.0.17をインストール可能
+
+MariaDB 10.0.xではMroongaのプラグインがバンドルされているので、MariaDB
+をインストール後に、プラグインを有効にすればすぐに使えるようになります。
+(バンドルされたMroongaはちょっと古いバージョンなので、最新のMroongaを使いたいなら
+mroonga.orgで案内しているパッケージを使ってください)
+
+プラグインのインストールには次のSQLを実行します。
+
+  INSTALL PLUGIN Mroonga SONAME 'ha_mroonga.so';
+  CREATE FUNCTION last_insert_grn_id RETURNS INTEGER SONAME 'ha_mroonga.so';
+  CREATE FUNCTION mroonga_snippet RETURNS STRING SONAME 'ha_mroonga.so';
+  CREATE FUNCTION mroonga_command RETURNS STRING SONAME 'ha_mroonga.so';
+  CREATE FUNCTION mroonga_escape RETURNS STRING SONAME 'ha_mroonga.so';
+
+## 
+
+# 変更点
+
+5.01からの変更点は以下の通りです。
+  http://mroonga.org/ja/docs/news.html#release-5-02
+
+## 改良
+
+## 修正
+
+## 感謝
+```
 # 5.01 for MySQL ML (日本MySQLユーザ会)
 
 TODO:
