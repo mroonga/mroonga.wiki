@@ -23,7 +23,7 @@
 今回のリリースのハイライトは以下のとおりです。
 
 * Debian 8.0 (jessie)とUbuntu 15.04 (vivid vervet)のサポート
-*
+* 範囲検索でレコード数を見積る際のパフォーマンスを改善
 
 ## Debian 8.0 (jessie)とUbuntu 15.04のサポート
 
