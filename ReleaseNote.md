@@ -75,7 +75,7 @@ Ubuntu 15.04 (vivid vervet)
   http://mroonga.org/docs/install/ubuntu.html
 
 mroonga.org introduces install procedure for MySQL package, but as you
-know, Debian 8.0 (jessie) and Ubutnu 15.04 supports MariaDBの10.0.x
+know, Debian 8.0 (jessie) and Ubutnu 15.04 supports MariaDB 10.0.x
 from distribution's official package.
 
 * Debian 8.0 supportes MariaDB 10.0.16
