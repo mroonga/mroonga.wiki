@@ -5,7 +5,7 @@
 
 今回のリリースのハイライトは以下のとおりです。
 
-* Debian 8.0 (jessie)とUbuntu 15.04 (vivid vervet)のサポート
+* Debian 8.0 (Jessie)とUbuntu 15.04 (Vivid Vervet)のサポート
 * 範囲検索でレコード数を見積る際のパフォーマンスを改善
 
   http://mroonga.org/ja/blog/2015/04/29/release.html
@@ -45,7 +45,7 @@ Mroonga 5.02 has been released!
 
 Mroonga is a MySQL storage engine that supports fast
 fulltext search and geolocation search. It is CJK ready.
-It uses groonga as a storage and fulltext search engine.
+It uses Groonga as a storage and fulltext search engine.
 
   http://mroonga.org/docs/news.html#release-5-02
   http://mroonga.org/en/blog/2015/04/29/release.html
@@ -56,26 +56,26 @@ Upgrade:   http://mroonga.org/docs/upgrade.html
 
 Topics
 
-* Supported Debian 8.0 (jessie) and Ubuntu 15.04 (vivid vervet)
+* Supported Debian 8.0 (Jessie) and Ubuntu 15.04 (Vivid Vervet)
 * Improved performance to estimate the number of records in range
 
-## Supported Debian 8.0 (jessie) and Ubuntu 15.04 (vivid vervet)
+## Supported Debian 8.0 (Jessie) and Ubuntu 15.04 (Vivid Vervet)
 
-In this release, Debian 8.0 (jessie) and Ubuntu 15.04 (vivid vervet)
+In this release, Debian 8.0 (Jessie) and Ubuntu 15.04 (Vivid Vervet)
 are supported.
 
 See following the URL to install Mroonga:
 
-Debian 8.0 (jessie)
+Debian 8.0 (Jessie)
 
   http://mroonga.org/docs/install/debian.html#jessie
 
-Ubuntu 15.04 (vivid vervet)
+Ubuntu 15.04 (Vivid Vervet)
 
   http://mroonga.org/docs/install/ubuntu.html
 
 mroonga.org introduces install procedure for MySQL package, but as you
-know, Debian 8.0 (jessie) and Ubutnu 15.04 supports MariaDB 10.0.x
+know, Debian 8.0 (Jessie) and Ubutnu 15.04 supports MariaDB 10.0.x
 from distribution's official package.
 
 * Debian 8.0 supportes MariaDB 10.0.16
@@ -97,7 +97,7 @@ Here is the install procedure about Mroonga:
 ## Improved performance to estimate the number of records in range
 
 In this release, we improved the performance by restructuring logics
-to calculate satistical information.
+to calculate statistical information.
 
 In the previous versions, Mroonga returns the real number of target
 records in range instead of estimated one. It affects the performance
@@ -145,26 +145,26 @@ this variable affects whether which index is used or not.
 
 今回のリリースのハイライトは以下のとおりです。
 
-* Debian 8.0 (jessie)とUbuntu 15.04 (vivid vervet)のサポート
+* Debian 8.0 (Jessie)とUbuntu 15.04 (Vivid Vervet)のサポート
 * 範囲検索でレコード数を見積る際のパフォーマンスを改善
 
-## Debian 8.0 (jessie)とUbuntu 15.04のサポート
+## Debian 8.0 (Jessie)とUbuntu 15.04のサポート
 
-4/25にリリースされたばかりのDebian 8.0 (jessie)と4/23にリリースされた
+4/25にリリースされたばかりのDebian 8.0 (Jessie)と4/23にリリースされた
 Ubuntu 15.04 (Vivid Vervet)に対応しました。
 
 インストール手順については次のURLを参照してください。
 
-Debian 8.0 (jessie)の場合
+Debian 8.0 (Jessie)の場合
 
   http://mroonga.org/ja/docs/install/debian.html#jessie
 
-Ubuntu 15.04 (vivid vervet)の場合
+Ubuntu 15.04 (Vivid Vervet)の場合
 
   http://mroonga.org/ja/docs/install/ubuntu.html
 
 mroonga.orgで案内しているMroongaのパッケージはMySQL向けになっています
-が、Debian 8.0 (jessie)とUbutnu 15.04ではMariaDBの10.0.xがディストリ
+が、Debian 8.0 (Jessie)とUbutnu 15.04ではMariaDBの10.0.xがディストリ
 ビューションの公式パッケージとしてインストールできます。
 
 * Debian 8.0ではMariaDB 10.0.16をインストール可能
