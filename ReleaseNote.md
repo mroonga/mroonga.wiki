@@ -58,9 +58,17 @@ Topics
 
 * Supported FT_SORTED flag in Mroonga
 
+## Supported FT_SORTED flag in Mroonga
 
-##
+In this release, Mroonga has been supported FT_SORTED flag.
+FT_SORTED flag means that Mroonga must sort search result set, then
+return it to MySQL. MySQL just returns it as response because
+result set is already sorted by storage engine - Mroonga.
 
+In the previous versions of Mroonga had not implemented this feature.
+
+It improves compatibility with MySQL and may be able to reduce
+redundant sorting in MySQL.
 
 # Changes
 
@@ -113,7 +121,6 @@ Topics
 
 * FT_SORTEDに対応し、よりストレージエンジンとしての仕様に準拠するよう
   にしました
-* ユニークインデックスまわりの不具合を修正しました
 
 ## FT_SORTEDに対応し、よりストレージエンジンとしての仕様に準拠
 
