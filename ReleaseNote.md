@@ -8,7 +8,7 @@
 * FT_SORTEDに対応し、よりストレージエンジンとしての仕様に準拠するよう
   にしました
 
-  http://mroonga.org/ja/blog/2015/04/29/release.html
+  http://mroonga.org/ja/blog/2015/05/29/release.html
 
 変更点の一覧を知るにはニュースを確認してください。
 
@@ -47,8 +47,8 @@ Mroonga is a MySQL storage engine that supports fast
 fulltext search and geolocation search. It is CJK ready.
 It uses Groonga as a storage and fulltext search engine.
 
-  http://mroonga.org/docs/news.html#release-5-02
-  http://mroonga.org/en/blog/2015/04/29/release.html
+  http://mroonga.org/docs/news.html#release-5-03
+  http://mroonga.org/en/blog/2015/05/29/release.html
 
 Document:  http://mroonga.org/docs/
 Install:   http://mroonga.org/docs/install.html
@@ -108,7 +108,7 @@ redundant sorting in MySQL.
 ```
 今日は肉の日(5/29)ですね。Mroonga 5.03をリリースしました！
 
-  http://mroonga.org/ja/docs/news.html#release-5-02
+  http://mroonga.org/ja/docs/news.html#release-5-03
 
 ドキュメント:
   http://mroonga.org/ja/docs/
