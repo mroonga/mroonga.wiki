@@ -1,3 +1,88 @@
+# 5.04 ja
+
+```
+今日は肉の日(6/29)ですね。Mroonga 5.04をリリースしました！
+
+  http://mroonga.org/ja/docs/news.html#release-5-04
+
+ドキュメント:
+  http://mroonga.org/ja/docs/
+インストールガイド:
+  http://mroonga.org/ja/docs/install.html
+アップグレード方法:
+  http://mroonga.org/ja/docs/upgrade.html
+
+今回のリリースのハイライトは以下のとおりです。
+
+* トークナイザーなどのパラメーター名を改善（6.XXまでは互換性あり）
+* [ストレージモード] `STRICT_TRANS_TABLES`のときの不正な日付の扱いを改善（非互換）
+
+### トークナイザーなどのパラメーター名を改善（6.XXまでは互換性あり）
+
+以下のパラメーター名が変更になりました。旧パラメーター名はMroonga6系（6.XX）までは使うことができますが、2017年2月にリリース予定の7.00で削除される予定です。すぐに影響はありませんが、早めの変更をおすすめします。
+
+* トークナイザー指定時のキーワードを`parser`から`tokenizer`に変更
+  * インデックスコメント: `parser` -> `tokenizer`
+  * サーバー変数: `mroonga_default_parser` -> `mroonga_default_tokenizer`
+* インデックスカラムのflagsのパラメーター名を`index_flags`から`flags`に変更
+* Groongaのカラムの型のパラメーター名を`type`から`groonga_type`に変更
+
+### [ストレージモード] `STRICT_TRANS_TABLES`のときの不正な日付の扱いを改善（非互換）
+
+ストレージモードのときに、`sql_mode`に`STRICT_TRANS_TABLES`が指定されたときの挙動が変更になりました。
+
+今までは、不正な日付（0月0日など）が指定された場合でもワーニングとなってレコードの挿入は成功していました。しかし、MySQL全体としては`STRICT_TRANS_TABLES`が指定された場合はワーニングがエラーになるという挙動なので、それに合わせてMroongaのストレージモードでもエラーにするようにしました。レコードの挿入も失敗するようになります。
+
+これは非互換な変更ですが、今までの挙動が問題だったので修正しました。
+
+なお、`STRICT_TRANS_TABLES`でない場合の挙動は変わっていません。0月0日のような日付は1月1日として扱われます。詳細はリファレンスをご覧ください。（近いうちに、`STRICT_TRANS_TABLES`の場合の記述を追加したいと思っています）
+
+* 5. 制限事項 — Mroonga v5.04 documentation
+  http://mroonga.org/ja/docs/reference/limitations.html#limitations-about-the-value-of-columns
+
+## 変更点
+
+5.03からの変更点は以下の通りです。
+  http://mroonga.org/ja/docs/news.html#release-5-04
+
+### 改良
+
+  * [rpm][mysql56-community-mroonga][percona-server-56-mroonga] インストール時にmysqldが動いていない場合は起動するようにしました。(これは5.03-2で入った変更です） [GitHub#58] [GMOメディア株式会社さんがパッチ提供]
+
+  * [mariadb10.1] APIの変更に追従しました。
+
+  * [mariadb] DDL内でカスタムパラメーターをサポートしました。この機能はMariaDBでのみ使うことができます。
+
+  * [ストレージモード] STRICT_TRANS_TABLES のときに、不正な日付をエラーにするようにしました。 [groonga-dev,03299] [GMOメディア株式会社さんが提案]
+
+  * カスタムトークナイザー使用時のキーワードを parser から tokenizer へ変更しました。
+
+    * インデックスコメント: parser -> tokenizer
+
+    * サーバー変数: mroonga_default_parser -> mroonga_default_tokenizer
+
+    * parser と mroonga_default_parser は非推奨ですが、Mroonga 6.XXまでは使うことができます。
+
+  * インデックスカラムのflagsのパラメーター名を変更しました。
+
+    * index_flags -> flags
+
+    * index_flags は非推奨ですが、Mroonga 6.XXまでは使うことができます。Mroonga 7.00で削除される予定です。
+
+  * [ストレージモード] カラムに対してGroongaに存在しない型を指定した場合にエラーメッセージを表示するようにしました。
+
+  * Groongaのカラムの型のパラメーター名を変更しました。
+
+    * type -> groonga_type
+
+    * type は非推奨ですが、Mroonga 6.XXまでは使うことができます。Mroonga 7.00で削除される予定です。
+
+### 感謝
+
+ *  GMOメディア株式会社さん
+
+```
+
 # 5.03 for MySQL ML (日本MySQLユーザ会)
 
 ```
