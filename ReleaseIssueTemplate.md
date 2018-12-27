@@ -41,6 +41,5 @@ guide: http://mroonga.org/ja/docs/developer/release.html (Japanese)
 - [ ] Announce on Twitter
 - [ ] Announce on Facebook
 
-the previous release: https://github.com/mroonga/mroonga/issues/206
-(8.04と8.05は依存関係の更新のみ)
+the previous release: #xxx
 ```
