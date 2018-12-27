@@ -1,5 +1,5 @@
 ```
-We plan to release 8.06 around 29th of this month.
+We plan to release X.XX around 29th of this month.
 
 guide: http://mroonga.org/ja/docs/developer/release.html (Japanese)
 （上記のMroongaのガイドは古いかもしれないので、主にGroongaのガイド http://groonga.org/ja/docs/contribution/development/release.html を参照した方がいいかも）
@@ -7,9 +7,17 @@ guide: http://mroonga.org/ja/docs/developer/release.html (Japanese)
 - [ ] NEWS
   - [ ] Update news
   - [ ] Translate news
-- [ ] Prepare Release Note for Mailing lists
-  - [ ] English
-  - [ ] Japanese
+- [ ] Prepare Release Note and announcement
+  - [ ] Blog https://github.com/mroonga/mroonga.github.com
+    - [ ] English
+    - [ ] Japanese
+  - [ ] Announce on mailing lists
+    - [ ] groonga-dev 
+    - [ ] groonga-talk
+    - [ ] mysql@mysql.gr.jp
+    - [ ] mysql@lists.mysql.com
+    - [ ] Twitter (Japanese/English)
+    - [ ] Facebook (Japanese/English)
 - [ ] Update documentation
   - [ ] Update .rst
   - [ ] Translate (Update .po)
