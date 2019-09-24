@@ -37,7 +37,7 @@ guide: http://mroonga.org/ja/docs/developer/release.html (Japanese)
   - [ ] groonga-dev 
   - [ ] groonga-talk
   - [ ] mysql@mysql.gr.jp
-  - [ ] mysql@lists.mysql.com
+  - [ ] https://forums.mysql.com (TODO:which topic?)
 - [ ] Announce on Twitter
 - [ ] Announce on Facebook
 
