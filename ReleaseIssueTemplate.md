@@ -21,7 +21,7 @@ We plan to release X.XX around 29th of this month.
 - [ ] Check Travis CI https://travis-ci.org/mroonga/mroonga
 - [ ] Check AppVeyor CI https://ci.appveyor.com/project/groonga/mroonga
 - [ ] Tagging
-- [ ] Upload source archives (.tar.gz、.zip)
+- [ ] Upload source archives (.tar.gz)
 - [ ] Upload packages
   - [ ] Debian (packages.groonga.org)
   - [ ] Ubuntu (launchpad)
