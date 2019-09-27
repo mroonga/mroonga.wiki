@@ -12,7 +12,7 @@ We plan to release X.XX around 29th of this month.
     - [ ] groonga-dev 
     - [ ] groonga-talk
     - [ ] mysql@mysql.gr.jp
-    - [ ] 
+    - [ ] https://forums.mysql.com
     - [ ] Twitter (Japanese/English)
     - [ ] Facebook (Japanese/English)
 - [ ] Update documentation
