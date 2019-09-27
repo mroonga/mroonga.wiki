@@ -1,9 +1,6 @@
 ```
 We plan to release X.XX around 29th of this month.
 
-guide: http://mroonga.org/ja/docs/developer/release.html (Japanese)
-（上記のMroongaのガイドは古いかもしれないので、主にGroongaのガイド http://groonga.org/ja/docs/contribution/development/release.html を参照した方がいいかも）
-
 - [ ] NEWS
   - [ ] Update news
   - [ ] Translate news
@@ -15,20 +12,21 @@ guide: http://mroonga.org/ja/docs/developer/release.html (Japanese)
     - [ ] groonga-dev 
     - [ ] groonga-talk
     - [ ] mysql@mysql.gr.jp
-    - [ ] mysql@lists.mysql.com
+    - [ ] 
     - [ ] Twitter (Japanese/English)
     - [ ] Facebook (Japanese/English)
 - [ ] Update documentation
   - [ ] Update .rst
   - [ ] Translate (Update .po)
 - [ ] Check Travis CI https://travis-ci.org/mroonga/mroonga
+- [ ] Check AppVeyor CI https://ci.appveyor.com/project/groonga/mroonga
 - [ ] Tagging
 - [ ] Upload source archives (.tar.gz、.zip)
 - [ ] Upload packages
-  - [ ] Debian
+  - [ ] Debian (packages.groonga.org)
   - [ ] Ubuntu (launchpad)
-  - [ ] CentOS
-  - [ ] Windows
+  - [ ] CentOS (packages.groonga.org)
+  - [ ] Windows (https://github.com/mroonga/mroonga/releases/)
 - [ ] Upload documentation for http://mroonga.org
 - [ ] Blog https://github.com/mroonga/mroonga.github.com
   - [ ] English
